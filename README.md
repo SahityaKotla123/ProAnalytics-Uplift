@@ -244,29 +244,12 @@ The Streamlit dashboard provides 5 interactive tabs:
 
 | Tab | Content |
 |-----|---------|
-| **◈ Overview** | KPIs, uplift distribution, segment pie chart, uplift/Qini curves, feature importance |
-| **⬡ Segments** | 4-segment cards, average uplift by segment, treatment vs control comparison |
-| **◎ Model Performance** | Baseline AUC scores, uplift curve, feature ranking |
-| **◆ ROI Simulator** | Interactive slider (5-100%), net ROI curve, revenue vs cost breakdown |
-| **● Cluster Analysis** | PCA scatter plots (K-Means clusters vs uplift segments) |
+| ** Overview** | KPIs, uplift distribution, segment pie chart, uplift/Qini curves, feature importance |
+| ** Segments** | 4-segment cards, average uplift by segment, treatment vs control comparison |
+| ** Model Performance** | Baseline AUC scores, uplift curve, feature ranking |
+| ** ROI Simulator** | Interactive slider (5-100%), net ROI curve, revenue vs cost breakdown |
+| ** Cluster Analysis** | PCA scatter plots (K-Means clusters vs uplift segments) |
 
----
-
-## Technical Details
-
-### Causal Inference Methodology
-
-**X-Learner** (Künzel et al., 2019):
-
-```
-Stage 1: Fit μ₁(x) = E[Y | T=1, X=x]  and  μ₀(x) = E[Y | T=0, X=x]
-Stage 2: Compute imputed effects
-         D¹ = Y¹ - μ₀(X¹)  (treated group)
-         D⁰ = μ₁(X⁰) - Y⁰  (control group)
-Stage 3: Fit τ₁(x) = E[D¹ | X=x]  and  τ₀(x) = E[D⁰ | X=x]
-Stage 4: Combine: τ(x) = g(x)·τ₀(x) + (1-g(x))·τ₁(x)
-         where g(x) = propensity score P(T=1 | X=x)
-```
 
 ### Bug Fixes & Improvements
 
