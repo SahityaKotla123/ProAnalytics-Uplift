@@ -1,0 +1,5572 @@
+{
+  "meta": {
+    "project": "Promotion Uplift Modeling Using Causal ML",
+    "team": "ProAnalytics",
+    "dataset": "Dunnhumby Complete Journey",
+    "n_customers": 2500,
+    "models_used": [
+      "T-Learner (XGBoost)",
+      "X-Learner (XGBoost)",
+      "Propensity Score (LR)"
+    ]
+  },
+  "kpis": {
+    "total_customers": 2500,
+    "persuadable_count": 180,
+    "persuadable_pct": 7.2,
+    "avg_uplift_score": 0.0113,
+    "treatment_purchase_rate": 91.41,
+    "control_purchase_rate": 67.17,
+    "lift": 24.23,
+    "qini_coefficient": 0.568,
+    "optimal_targeting_pct": 50,
+    "max_net_roi": 6935.93,
+    "total_revenue": 415504.0
+  },
+  "segments": {
+    "Persuadable": 180,
+    "Moderate Responder": 391,
+    "Sure Thing / Neutral": 1451,
+    "Do-Not-Disturb": 478
+  },
+  "uplift_histogram": [
+    {
+      "bin": -0.449,
+      "count": 1
+    },
+    {
+      "bin": -0.41,
+      "count": 4
+    },
+    {
+      "bin": -0.371,
+      "count": 4
+    },
+    {
+      "bin": -0.331,
+      "count": 13
+    },
+    {
+      "bin": -0.292,
+      "count": 18
+    },
+    {
+      "bin": -0.253,
+      "count": 33
+    },
+    {
+      "bin": -0.214,
+      "count": 54
+    },
+    {
+      "bin": -0.175,
+      "count": 81
+    },
+    {
+      "bin": -0.135,
+      "count": 115
+    },
+    {
+      "bin": -0.096,
+      "count": 127
+    },
+    {
+      "bin": -0.057,
+      "count": 354
+    },
+    {
+      "bin": -0.018,
+      "count": 682
+    },
+    {
+      "bin": 0.021,
+      "count": 553
+    },
+    {
+      "bin": 0.061,
+      "count": 179
+    },
+    {
+      "bin": 0.1,
+      "count": 87
+    },
+    {
+      "bin": 0.139,
+      "count": 64
+    },
+    {
+      "bin": 0.178,
+      "count": 29
+    },
+    {
+      "bin": 0.217,
+      "count": 12
+    },
+    {
+      "bin": 0.256,
+      "count": 12
+    },
+    {
+      "bin": 0.296,
+      "count": 11
+    },
+    {
+      "bin": 0.335,
+      "count": 10
+    },
+    {
+      "bin": 0.374,
+      "count": 5
+    },
+    {
+      "bin": 0.413,
+      "count": 17
+    },
+    {
+      "bin": 0.452,
+      "count": 4
+    },
+    {
+      "bin": 0.492,
+      "count": 6
+    },
+    {
+      "bin": 0.531,
+      "count": 7
+    },
+    {
+      "bin": 0.57,
+      "count": 7
+    },
+    {
+      "bin": 0.609,
+      "count": 6
+    },
+    {
+      "bin": 0.648,
+      "count": 1
+    },
+    {
+      "bin": 0.688,
+      "count": 4
+    }
+  ],
+  "uplift_curve": [
+    {
+      "percentile": 5.0,
+      "model": 3.616
+    },
+    {
+      "percentile": 10.0,
+      "model": 5.125
+    },
+    {
+      "percentile": 15.0,
+      "model": 7.301
+    },
+    {
+      "percentile": 20.0,
+      "model": 9.924
+    },
+    {
+      "percentile": 25.0,
+      "model": 12.041
+    },
+    {
+      "percentile": 30.0,
+      "model": 13.71
+    },
+    {
+      "percentile": 35.0,
+      "model": 15.598
+    },
+    {
+      "percentile": 40.0,
+      "model": 17.283
+    },
+    {
+      "percentile": 45.0,
+      "model": 18.742
+    },
+    {
+      "percentile": 50.0,
+      "model": 19.834
+    },
+    {
+      "percentile": 55.0,
+      "model": 21.15
+    },
+    {
+      "percentile": 60.0,
+      "model": 23.008
+    },
+    {
+      "percentile": 65.0,
+      "model": 24.201
+    },
+    {
+      "percentile": 70.0,
+      "model": 25.745
+    },
+    {
+      "percentile": 75.0,
+      "model": 26.711
+    },
+    {
+      "percentile": 80.0,
+      "model": 27.331
+    },
+    {
+      "percentile": 85.0,
+      "model": 27.471
+    },
+    {
+      "percentile": 90.0,
+      "model": 27.308
+    },
+    {
+      "percentile": 95.0,
+      "model": 25.832
+    },
+    {
+      "percentile": 100.0,
+      "model": 24.235
+    }
+  ],
+  "qini_curve": [
+    {
+      "percentile": 5.0,
+      "model": 1.12,
+      "random": 0
+    },
+    {
+      "percentile": 10.0,
+      "model": -3.1,
+      "random": 0
+    },
+    {
+      "percentile": 15.0,
+      "model": -4.69,
+      "random": 0
+    },
+    {
+      "percentile": 20.0,
+      "model": -1.3,
+      "random": 0
+    },
+    {
+      "percentile": 25.0,
+      "model": 1.12,
+      "random": 0
+    },
+    {
+      "percentile": 30.0,
+      "model": 3.68,
+      "random": 0
+    },
+    {
+      "percentile": 35.0,
+      "model": 7.84,
+      "random": 0
+    },
+    {
+      "percentile": 40.0,
+      "model": 13.92,
+      "random": 0
+    },
+    {
+      "percentile": 45.0,
+      "model": 14.94,
+      "random": 0
+    },
+    {
+      "percentile": 50.0,
+      "model": 21.59,
+      "random": 0
+    },
+    {
+      "percentile": 55.0,
+      "model": 25.7,
+      "random": 0
+    },
+    {
+      "percentile": 60.0,
+      "model": 33.29,
+      "random": 0
+    },
+    {
+      "percentile": 65.0,
+      "model": 39.54,
+      "random": 0
+    },
+    {
+      "percentile": 70.0,
+      "model": 45.13,
+      "random": 0
+    },
+    {
+      "percentile": 75.0,
+      "model": 50.04,
+      "random": 0
+    },
+    {
+      "percentile": 80.0,
+      "model": 52.6,
+      "random": 0
+    },
+    {
+      "percentile": 85.0,
+      "model": 47.49,
+      "random": 0
+    },
+    {
+      "percentile": 90.0,
+      "model": 38.84,
+      "random": 0
+    },
+    {
+      "percentile": 95.0,
+      "model": 19.11,
+      "random": 0
+    },
+    {
+      "percentile": 100.0,
+      "model": 0.0,
+      "random": 0
+    }
+  ],
+  "feature_importance": [
+    {
+      "feature": "Rfm Score",
+      "importance": 0.2341
+    },
+    {
+      "feature": "Past Promo Response",
+      "importance": 0.1121
+    },
+    {
+      "feature": "Purchase Frequency",
+      "importance": 0.0821
+    },
+    {
+      "feature": "Household Size",
+      "importance": 0.0804
+    },
+    {
+      "feature": "Num Categories",
+      "importance": 0.0576
+    },
+    {
+      "feature": "Recency Days",
+      "importance": 0.0526
+    },
+    {
+      "feature": "Engagement Score",
+      "importance": 0.0493
+    },
+    {
+      "feature": "Avg Basket Value",
+      "importance": 0.0488
+    },
+    {
+      "feature": "Store Visits",
+      "importance": 0.0458
+    },
+    {
+      "feature": "Weekend Shopper",
+      "importance": 0.0458
+    },
+    {
+      "feature": "Value Score",
+      "importance": 0.0446
+    },
+    {
+      "feature": "Income Encoded",
+      "importance": 0.0392
+    }
+  ],
+  "baseline_models": {
+    "Logistic Regression": {
+      "auc": 0.8772
+    },
+    "Random Forest": {
+      "auc": 0.8694
+    },
+    "XGBoost": {
+      "auc": 0.8384
+    },
+    "Gradient Boosting": {
+      "auc": 0.8725
+    }
+  },
+  "treatment_control": {
+    "treatment_purchase_rate": 91.41,
+    "control_purchase_rate": 67.17,
+    "avg_revenue_treated": 225.01,
+    "avg_revenue_control": 76.05,
+    "n_treated": 1513,
+    "n_control": 987
+  },
+  "roi_simulation": [
+    {
+      "pct_targeted": 5,
+      "n_customers": 125,
+      "incremental_revenue": 645.71,
+      "discount_cost": 250.0,
+      "net_roi": 395.71,
+      "roi_pct": 158.3
+    },
+    {
+      "pct_targeted": 10,
+      "n_customers": 250,
+      "incremental_revenue": 2509.1,
+      "discount_cost": 500.0,
+      "net_roi": 2009.1,
+      "roi_pct": 401.8
+    },
+    {
+      "pct_targeted": 15,
+      "n_customers": 375,
+      "incremental_revenue": 3576.97,
+      "discount_cost": 750.0,
+      "net_roi": 2826.97,
+      "roi_pct": 376.9
+    },
+    {
+      "pct_targeted": 20,
+      "n_customers": 500,
+      "incremental_revenue": 4844.22,
+      "discount_cost": 1000.0,
+      "net_roi": 3844.22,
+      "roi_pct": 384.4
+    },
+    {
+      "pct_targeted": 25,
+      "n_customers": 625,
+      "incremental_revenue": 6259.22,
+      "discount_cost": 1250.0,
+      "net_roi": 5009.22,
+      "roi_pct": 400.7
+    },
+    {
+      "pct_targeted": 30,
+      "n_customers": 750,
+      "incremental_revenue": 7317.14,
+      "discount_cost": 1500.0,
+      "net_roi": 5817.14,
+      "roi_pct": 387.8
+    },
+    {
+      "pct_targeted": 35,
+      "n_customers": 875,
+      "incremental_revenue": 8027.32,
+      "discount_cost": 1750.0,
+      "net_roi": 6277.32,
+      "roi_pct": 358.7
+    },
+    {
+      "pct_targeted": 40,
+      "n_customers": 1000,
+      "incremental_revenue": 8697.22,
+      "discount_cost": 2000.0,
+      "net_roi": 6697.22,
+      "roi_pct": 334.9
+    },
+    {
+      "pct_targeted": 45,
+      "n_customers": 1125,
+      "incremental_revenue": 9155.49,
+      "discount_cost": 2250.0,
+      "net_roi": 6905.49,
+      "roi_pct": 306.9
+    },
+    {
+      "pct_targeted": 50,
+      "n_customers": 1250,
+      "incremental_revenue": 9435.93,
+      "discount_cost": 2500.0,
+      "net_roi": 6935.93,
+      "roi_pct": 277.4
+    },
+    {
+      "pct_targeted": 55,
+      "n_customers": 1375,
+      "incremental_revenue": 9549.4,
+      "discount_cost": 2750.0,
+      "net_roi": 6799.4,
+      "roi_pct": 247.3
+    },
+    {
+      "pct_targeted": 60,
+      "n_customers": 1500,
+      "incremental_revenue": 9550.12,
+      "discount_cost": 3000.0,
+      "net_roi": 6550.12,
+      "roi_pct": 218.3
+    },
+    {
+      "pct_targeted": 65,
+      "n_customers": 1625,
+      "incremental_revenue": 9550.12,
+      "discount_cost": 3250.0,
+      "net_roi": 6300.12,
+      "roi_pct": 193.8
+    },
+    {
+      "pct_targeted": 70,
+      "n_customers": 1750,
+      "incremental_revenue": 9550.12,
+      "discount_cost": 3500.0,
+      "net_roi": 6050.12,
+      "roi_pct": 172.9
+    },
+    {
+      "pct_targeted": 75,
+      "n_customers": 1875,
+      "incremental_revenue": 9550.12,
+      "discount_cost": 3750.0,
+      "net_roi": 5800.12,
+      "roi_pct": 154.7
+    },
+    {
+      "pct_targeted": 80,
+      "n_customers": 2000,
+      "incremental_revenue": 9550.12,
+      "discount_cost": 4000.0,
+      "net_roi": 5550.12,
+      "roi_pct": 138.8
+    },
+    {
+      "pct_targeted": 85,
+      "n_customers": 2125,
+      "incremental_revenue": 9550.12,
+      "discount_cost": 4250.0,
+      "net_roi": 5300.12,
+      "roi_pct": 124.7
+    },
+    {
+      "pct_targeted": 90,
+      "n_customers": 2250,
+      "incremental_revenue": 9550.12,
+      "discount_cost": 4500.0,
+      "net_roi": 5050.12,
+      "roi_pct": 112.2
+    },
+    {
+      "pct_targeted": 95,
+      "n_customers": 2375,
+      "incremental_revenue": 9550.12,
+      "discount_cost": 4750.0,
+      "net_roi": 4800.12,
+      "roi_pct": 101.1
+    },
+    {
+      "pct_targeted": 100,
+      "n_customers": 2500,
+      "incremental_revenue": 9550.12,
+      "discount_cost": 5000.0,
+      "net_roi": 4550.12,
+      "roi_pct": 91.0
+    }
+  ],
+  "best_roi": {
+    "pct_targeted": 50,
+    "n_customers": 1250,
+    "incremental_revenue": 9435.93,
+    "discount_cost": 2500.0,
+    "net_roi": 6935.93,
+    "roi_pct": 277.4
+  },
+  "pca_clusters": [
+    {
+      "x": -0.063,
+      "y": 0.222,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.2175
+    },
+    {
+      "x": 0.084,
+      "y": 0.26,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0094
+    },
+    {
+      "x": 2.021,
+      "y": -2.693,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.041
+    },
+    {
+      "x": -2.566,
+      "y": -0.193,
+      "cluster": 1,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.067
+    },
+    {
+      "x": 0.007,
+      "y": -0.053,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0009
+    },
+    {
+      "x": -2.824,
+      "y": 0.853,
+      "cluster": 1,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0185
+    },
+    {
+      "x": -1.259,
+      "y": 0.601,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0231
+    },
+    {
+      "x": 0.848,
+      "y": -0.207,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0344
+    },
+    {
+      "x": 0.327,
+      "y": 0.511,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0281
+    },
+    {
+      "x": 1.377,
+      "y": 2.208,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0457
+    },
+    {
+      "x": 1.747,
+      "y": -0.195,
+      "cluster": 3,
+      "segment": "Moderate Responder",
+      "uplift": 0.0673
+    },
+    {
+      "x": -1.051,
+      "y": 0.751,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.0583
+    },
+    {
+      "x": 1.711,
+      "y": -0.227,
+      "cluster": 3,
+      "segment": "Moderate Responder",
+      "uplift": 0.0502
+    },
+    {
+      "x": 1.003,
+      "y": -2.013,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0127
+    },
+    {
+      "x": 1.265,
+      "y": 2.552,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0319
+    },
+    {
+      "x": -0.066,
+      "y": -0.173,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0432
+    },
+    {
+      "x": -1.385,
+      "y": 0.494,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0207
+    },
+    {
+      "x": 0.281,
+      "y": -0.135,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0321
+    },
+    {
+      "x": -0.898,
+      "y": -0.064,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.0984
+    },
+    {
+      "x": 1.414,
+      "y": -1.216,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.021
+    },
+    {
+      "x": 1.914,
+      "y": -0.181,
+      "cluster": 2,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0125
+    },
+    {
+      "x": 1.347,
+      "y": 0.028,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0198
+    },
+    {
+      "x": 1.65,
+      "y": -0.435,
+      "cluster": 3,
+      "segment": "Moderate Responder",
+      "uplift": 0.0503
+    },
+    {
+      "x": -0.399,
+      "y": 0.22,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.0745
+    },
+    {
+      "x": -0.196,
+      "y": -0.833,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0328
+    },
+    {
+      "x": 1.549,
+      "y": -2.048,
+      "cluster": 3,
+      "segment": "Moderate Responder",
+      "uplift": 0.0886
+    },
+    {
+      "x": 1.762,
+      "y": -1.666,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0244
+    },
+    {
+      "x": 0.784,
+      "y": 0.269,
+      "cluster": 3,
+      "segment": "Moderate Responder",
+      "uplift": 0.0532
+    },
+    {
+      "x": 0.441,
+      "y": 0.159,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.017
+    },
+    {
+      "x": 1.008,
+      "y": 0.125,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.039
+    },
+    {
+      "x": -0.936,
+      "y": -0.219,
+      "cluster": 0,
+      "segment": "Persuadable",
+      "uplift": 0.1633
+    },
+    {
+      "x": -3.866,
+      "y": 0.431,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.426
+    },
+    {
+      "x": 0.84,
+      "y": 0.006,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0431
+    },
+    {
+      "x": 1.564,
+      "y": -0.419,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0192
+    },
+    {
+      "x": 0.913,
+      "y": 0.176,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0348
+    },
+    {
+      "x": 1.829,
+      "y": -2.312,
+      "cluster": 2,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0375
+    },
+    {
+      "x": -3.722,
+      "y": -0.007,
+      "cluster": 1,
+      "segment": "Moderate Responder",
+      "uplift": 0.14
+    },
+    {
+      "x": 1.125,
+      "y": 0.192,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0392
+    },
+    {
+      "x": 3.321,
+      "y": 3.451,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0258
+    },
+    {
+      "x": 1.309,
+      "y": 0.209,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0022
+    },
+    {
+      "x": 0.614,
+      "y": -1.516,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0423
+    },
+    {
+      "x": 0.088,
+      "y": -1.571,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0359
+    },
+    {
+      "x": -3.648,
+      "y": 0.512,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.3357
+    },
+    {
+      "x": 0.148,
+      "y": 1.162,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0255
+    },
+    {
+      "x": 1.786,
+      "y": -0.333,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0312
+    },
+    {
+      "x": 0.853,
+      "y": -0.882,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0402
+    },
+    {
+      "x": -0.64,
+      "y": -0.828,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1629
+    },
+    {
+      "x": -0.343,
+      "y": -0.351,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.0605
+    },
+    {
+      "x": -0.103,
+      "y": -0.066,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0445
+    },
+    {
+      "x": -0.789,
+      "y": 0.656,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1482
+    },
+    {
+      "x": -0.412,
+      "y": 0.078,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1773
+    },
+    {
+      "x": 1.625,
+      "y": -0.031,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.004
+    },
+    {
+      "x": 0.839,
+      "y": -2.864,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.03
+    },
+    {
+      "x": -0.216,
+      "y": -0.055,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.1322
+    },
+    {
+      "x": -3.569,
+      "y": 0.033,
+      "cluster": 1,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.227
+    },
+    {
+      "x": 0.627,
+      "y": 0.549,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.004
+    },
+    {
+      "x": 0.035,
+      "y": 0.756,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1134
+    },
+    {
+      "x": -3.997,
+      "y": -0.523,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.3352
+    },
+    {
+      "x": 3.024,
+      "y": 3.345,
+      "cluster": 2,
+      "segment": "Moderate Responder",
+      "uplift": 0.1361
+    },
+    {
+      "x": -0.395,
+      "y": -1.272,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0185
+    },
+    {
+      "x": 1.371,
+      "y": 0.439,
+      "cluster": 2,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0426
+    },
+    {
+      "x": 1.123,
+      "y": -0.495,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0045
+    },
+    {
+      "x": 1.044,
+      "y": -0.741,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0473
+    },
+    {
+      "x": 5.551,
+      "y": 2.141,
+      "cluster": 2,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0335
+    },
+    {
+      "x": -0.352,
+      "y": -0.82,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0342
+    },
+    {
+      "x": -3.677,
+      "y": -0.009,
+      "cluster": 1,
+      "segment": "Moderate Responder",
+      "uplift": 0.1007
+    },
+    {
+      "x": 2.296,
+      "y": -0.358,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0074
+    },
+    {
+      "x": -0.872,
+      "y": -0.392,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0241
+    },
+    {
+      "x": -0.27,
+      "y": -0.114,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1262
+    },
+    {
+      "x": 0.474,
+      "y": -2.193,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.011
+    },
+    {
+      "x": -2.684,
+      "y": -0.349,
+      "cluster": 1,
+      "segment": "Moderate Responder",
+      "uplift": 0.0786
+    },
+    {
+      "x": 2.101,
+      "y": 2.569,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0345
+    },
+    {
+      "x": -0.203,
+      "y": -0.547,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.227
+    },
+    {
+      "x": -3.695,
+      "y": 0.056,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.1756
+    },
+    {
+      "x": 0.525,
+      "y": 0.239,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0285
+    },
+    {
+      "x": -1.475,
+      "y": 0.032,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.0613
+    },
+    {
+      "x": -2.988,
+      "y": -0.503,
+      "cluster": 1,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1972
+    },
+    {
+      "x": -0.13,
+      "y": -0.724,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.0713
+    },
+    {
+      "x": 0.429,
+      "y": -0.147,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0007
+    },
+    {
+      "x": -0.471,
+      "y": 0.846,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0085
+    },
+    {
+      "x": -0.949,
+      "y": -0.413,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.2138
+    },
+    {
+      "x": -3.843,
+      "y": 0.365,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.522
+    },
+    {
+      "x": 1.042,
+      "y": -1.986,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.0579
+    },
+    {
+      "x": 0.061,
+      "y": -0.09,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.0608
+    },
+    {
+      "x": -0.252,
+      "y": -0.148,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.031
+    },
+    {
+      "x": -0.007,
+      "y": 0.275,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0265
+    },
+    {
+      "x": 1.417,
+      "y": 0.097,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0128
+    },
+    {
+      "x": 0.449,
+      "y": 0.068,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0373
+    },
+    {
+      "x": 2.213,
+      "y": -1.152,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0466
+    },
+    {
+      "x": 1.014,
+      "y": 0.414,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0366
+    },
+    {
+      "x": -0.679,
+      "y": 0.617,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1668
+    },
+    {
+      "x": 1.602,
+      "y": 0.202,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0184
+    },
+    {
+      "x": -3.645,
+      "y": 0.398,
+      "cluster": 1,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1133
+    },
+    {
+      "x": 0.253,
+      "y": 0.421,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0032
+    },
+    {
+      "x": 1.451,
+      "y": 3.994,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0476
+    },
+    {
+      "x": -0.122,
+      "y": -0.959,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0438
+    },
+    {
+      "x": 1.005,
+      "y": -0.321,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0088
+    },
+    {
+      "x": 5.07,
+      "y": -0.381,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0265
+    },
+    {
+      "x": -2.299,
+      "y": -0.064,
+      "cluster": 1,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1097
+    },
+    {
+      "x": 0.911,
+      "y": -3.073,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0034
+    },
+    {
+      "x": -0.183,
+      "y": -0.682,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0478
+    },
+    {
+      "x": -2.339,
+      "y": -0.288,
+      "cluster": 1,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1696
+    },
+    {
+      "x": 0.009,
+      "y": 0.198,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.0718
+    },
+    {
+      "x": 1.032,
+      "y": 0.083,
+      "cluster": 2,
+      "segment": "Moderate Responder",
+      "uplift": 0.0597
+    },
+    {
+      "x": -1.144,
+      "y": 0.927,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1728
+    },
+    {
+      "x": -0.618,
+      "y": 0.259,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.079
+    },
+    {
+      "x": 1.07,
+      "y": 0.119,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0114
+    },
+    {
+      "x": 1.23,
+      "y": 0.799,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0188
+    },
+    {
+      "x": -0.145,
+      "y": -0.513,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.0541
+    },
+    {
+      "x": 0.017,
+      "y": -0.276,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.0529
+    },
+    {
+      "x": 0.016,
+      "y": -0.269,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1388
+    },
+    {
+      "x": 1.336,
+      "y": -0.036,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.02
+    },
+    {
+      "x": 0.164,
+      "y": 0.089,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0198
+    },
+    {
+      "x": 0.12,
+      "y": -0.543,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0491
+    },
+    {
+      "x": 0.712,
+      "y": -0.055,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0038
+    },
+    {
+      "x": -0.689,
+      "y": 0.406,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.0518
+    },
+    {
+      "x": 2.508,
+      "y": 0.545,
+      "cluster": 3,
+      "segment": "Moderate Responder",
+      "uplift": 0.0544
+    },
+    {
+      "x": 0.558,
+      "y": 0.723,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0012
+    },
+    {
+      "x": 0.989,
+      "y": 2.241,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0187
+    },
+    {
+      "x": 0.65,
+      "y": -1.155,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0357
+    },
+    {
+      "x": 0.953,
+      "y": -0.666,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0375
+    },
+    {
+      "x": 0.663,
+      "y": -0.248,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.0526
+    },
+    {
+      "x": 0.216,
+      "y": 0.657,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.0662
+    },
+    {
+      "x": 0.299,
+      "y": -0.625,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.3001
+    },
+    {
+      "x": 1.0,
+      "y": 0.354,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0289
+    },
+    {
+      "x": 0.716,
+      "y": 0.387,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0235
+    },
+    {
+      "x": 0.513,
+      "y": -0.03,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.0627
+    },
+    {
+      "x": 0.089,
+      "y": -2.158,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0159
+    },
+    {
+      "x": 0.362,
+      "y": -2.737,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0213
+    },
+    {
+      "x": -0.246,
+      "y": -0.244,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.0706
+    },
+    {
+      "x": -0.764,
+      "y": -0.088,
+      "cluster": 0,
+      "segment": "Persuadable",
+      "uplift": 0.1656
+    },
+    {
+      "x": 0.679,
+      "y": -0.078,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.0521
+    },
+    {
+      "x": 0.843,
+      "y": -0.41,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.0564
+    },
+    {
+      "x": -0.325,
+      "y": -0.368,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0281
+    },
+    {
+      "x": 0.85,
+      "y": -0.473,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0181
+    },
+    {
+      "x": 1.302,
+      "y": -0.285,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0192
+    },
+    {
+      "x": -4.03,
+      "y": -0.251,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.5491
+    },
+    {
+      "x": -0.042,
+      "y": -0.313,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.051
+    },
+    {
+      "x": 0.247,
+      "y": 0.911,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0271
+    },
+    {
+      "x": 0.286,
+      "y": -0.338,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.0526
+    },
+    {
+      "x": 0.194,
+      "y": -0.253,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.0584
+    },
+    {
+      "x": 1.773,
+      "y": 0.357,
+      "cluster": 2,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0388
+    },
+    {
+      "x": -0.614,
+      "y": -0.27,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0213
+    },
+    {
+      "x": 0.058,
+      "y": -0.211,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.067
+    },
+    {
+      "x": 1.209,
+      "y": 1.721,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0453
+    },
+    {
+      "x": -0.255,
+      "y": -0.366,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.1173
+    },
+    {
+      "x": -1.559,
+      "y": 0.149,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.1193
+    },
+    {
+      "x": -0.297,
+      "y": 0.438,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0428
+    },
+    {
+      "x": -1.155,
+      "y": 1.018,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.129
+    },
+    {
+      "x": -0.022,
+      "y": 3.219,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.1044
+    },
+    {
+      "x": 0.888,
+      "y": -0.073,
+      "cluster": 3,
+      "segment": "Moderate Responder",
+      "uplift": 0.0725
+    },
+    {
+      "x": -0.548,
+      "y": -0.467,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.2052
+    },
+    {
+      "x": 0.429,
+      "y": -0.507,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.027
+    },
+    {
+      "x": 0.297,
+      "y": -1.489,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.01
+    },
+    {
+      "x": 0.609,
+      "y": -0.505,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0072
+    },
+    {
+      "x": 2.475,
+      "y": 2.655,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0115
+    },
+    {
+      "x": 1.186,
+      "y": -1.056,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0313
+    },
+    {
+      "x": 0.213,
+      "y": -0.033,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.002
+    },
+    {
+      "x": -0.211,
+      "y": -0.472,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0072
+    },
+    {
+      "x": -0.29,
+      "y": 0.579,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.2667
+    },
+    {
+      "x": -1.026,
+      "y": -0.385,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0148
+    },
+    {
+      "x": -0.323,
+      "y": -0.277,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.029
+    },
+    {
+      "x": 1.091,
+      "y": 0.017,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0002
+    },
+    {
+      "x": 0.21,
+      "y": 0.013,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.0915
+    },
+    {
+      "x": -0.045,
+      "y": 0.119,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1218
+    },
+    {
+      "x": -2.028,
+      "y": -0.145,
+      "cluster": 1,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1788
+    },
+    {
+      "x": 0.683,
+      "y": -0.298,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0438
+    },
+    {
+      "x": 2.248,
+      "y": 1.906,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0431
+    },
+    {
+      "x": 2.487,
+      "y": -0.457,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0064
+    },
+    {
+      "x": 0.342,
+      "y": -0.235,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0071
+    },
+    {
+      "x": -0.118,
+      "y": 1.92,
+      "cluster": 0,
+      "segment": "Persuadable",
+      "uplift": 0.1781
+    },
+    {
+      "x": -0.125,
+      "y": -1.326,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0151
+    },
+    {
+      "x": 0.445,
+      "y": 0.169,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0172
+    },
+    {
+      "x": 0.642,
+      "y": -0.019,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.1201
+    },
+    {
+      "x": 1.352,
+      "y": 1.388,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0309
+    },
+    {
+      "x": 1.723,
+      "y": -0.306,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0175
+    },
+    {
+      "x": 0.168,
+      "y": -0.805,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0276
+    },
+    {
+      "x": -2.949,
+      "y": 1.91,
+      "cluster": 1,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0068
+    },
+    {
+      "x": 0.295,
+      "y": 2.291,
+      "cluster": 3,
+      "segment": "Moderate Responder",
+      "uplift": 0.1001
+    },
+    {
+      "x": -0.243,
+      "y": -0.223,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1536
+    },
+    {
+      "x": 1.944,
+      "y": 1.293,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0009
+    },
+    {
+      "x": 0.456,
+      "y": -0.049,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0084
+    },
+    {
+      "x": 1.597,
+      "y": 1.01,
+      "cluster": 3,
+      "segment": "Moderate Responder",
+      "uplift": 0.0607
+    },
+    {
+      "x": 0.85,
+      "y": 0.034,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0184
+    },
+    {
+      "x": -3.745,
+      "y": -0.066,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.4468
+    },
+    {
+      "x": -3.365,
+      "y": 2.49,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.166
+    },
+    {
+      "x": 0.31,
+      "y": 0.059,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.021
+    },
+    {
+      "x": 1.243,
+      "y": -0.282,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0171
+    },
+    {
+      "x": -0.096,
+      "y": -0.058,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0074
+    },
+    {
+      "x": -0.263,
+      "y": -0.12,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0277
+    },
+    {
+      "x": 0.8,
+      "y": 0.026,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0069
+    },
+    {
+      "x": -1.069,
+      "y": 0.059,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.078
+    },
+    {
+      "x": -1.632,
+      "y": 0.271,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0369
+    },
+    {
+      "x": 0.636,
+      "y": 2.679,
+      "cluster": 3,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.0982
+    },
+    {
+      "x": 0.754,
+      "y": -0.337,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0298
+    },
+    {
+      "x": 0.066,
+      "y": 0.958,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0009
+    },
+    {
+      "x": 2.143,
+      "y": -0.091,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0357
+    },
+    {
+      "x": -0.01,
+      "y": -0.057,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.0712
+    },
+    {
+      "x": 0.063,
+      "y": -0.506,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1045
+    },
+    {
+      "x": 0.031,
+      "y": 2.314,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1457
+    },
+    {
+      "x": 1.172,
+      "y": -0.277,
+      "cluster": 3,
+      "segment": "Moderate Responder",
+      "uplift": 0.1269
+    },
+    {
+      "x": -0.139,
+      "y": 0.5,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1224
+    },
+    {
+      "x": 0.99,
+      "y": 0.221,
+      "cluster": 3,
+      "segment": "Moderate Responder",
+      "uplift": 0.0543
+    },
+    {
+      "x": 2.169,
+      "y": -3.032,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0083
+    },
+    {
+      "x": 3.479,
+      "y": 0.137,
+      "cluster": 2,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0134
+    },
+    {
+      "x": -0.187,
+      "y": -0.559,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.0509
+    },
+    {
+      "x": -0.321,
+      "y": -0.292,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.084
+    },
+    {
+      "x": 0.52,
+      "y": -0.371,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0221
+    },
+    {
+      "x": 1.421,
+      "y": -2.728,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0346
+    },
+    {
+      "x": -3.854,
+      "y": 0.12,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.7263
+    },
+    {
+      "x": 0.943,
+      "y": 0.19,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1331
+    },
+    {
+      "x": 0.384,
+      "y": -1.051,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.1359
+    },
+    {
+      "x": -2.301,
+      "y": 0.424,
+      "cluster": 1,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0304
+    },
+    {
+      "x": 0.57,
+      "y": 2.376,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.0809
+    },
+    {
+      "x": -0.885,
+      "y": -0.054,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0138
+    },
+    {
+      "x": -0.421,
+      "y": -0.41,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.2383
+    },
+    {
+      "x": -1.249,
+      "y": 0.079,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.2371
+    },
+    {
+      "x": 0.268,
+      "y": -2.639,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0102
+    },
+    {
+      "x": 3.271,
+      "y": -0.341,
+      "cluster": 2,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0107
+    },
+    {
+      "x": 2.041,
+      "y": 0.238,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.031
+    },
+    {
+      "x": -0.501,
+      "y": -0.038,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.1323
+    },
+    {
+      "x": 0.971,
+      "y": 0.19,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0432
+    },
+    {
+      "x": 0.593,
+      "y": -0.436,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0269
+    },
+    {
+      "x": -1.099,
+      "y": 0.623,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0173
+    },
+    {
+      "x": -0.136,
+      "y": 0.002,
+      "cluster": 0,
+      "segment": "Persuadable",
+      "uplift": 0.1568
+    },
+    {
+      "x": 0.977,
+      "y": 0.927,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0477
+    },
+    {
+      "x": 1.187,
+      "y": 0.244,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0138
+    },
+    {
+      "x": 0.029,
+      "y": -2.196,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0001
+    },
+    {
+      "x": -0.167,
+      "y": 0.552,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0332
+    },
+    {
+      "x": -0.827,
+      "y": 0.233,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.0883
+    },
+    {
+      "x": -0.254,
+      "y": -2.4,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.0519
+    },
+    {
+      "x": -3.541,
+      "y": 0.639,
+      "cluster": 1,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0459
+    },
+    {
+      "x": -1.829,
+      "y": -0.3,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.0827
+    },
+    {
+      "x": 0.08,
+      "y": -0.408,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.002
+    },
+    {
+      "x": 0.168,
+      "y": -0.308,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1461
+    },
+    {
+      "x": -0.735,
+      "y": 0.135,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1535
+    },
+    {
+      "x": 0.353,
+      "y": -0.993,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0079
+    },
+    {
+      "x": 0.383,
+      "y": -0.773,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0164
+    },
+    {
+      "x": 0.825,
+      "y": -0.737,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0253
+    },
+    {
+      "x": -3.829,
+      "y": 0.467,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.4336
+    },
+    {
+      "x": 0.214,
+      "y": -0.203,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.046
+    },
+    {
+      "x": 0.772,
+      "y": 0.388,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0396
+    },
+    {
+      "x": -1.402,
+      "y": 0.423,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0466
+    },
+    {
+      "x": -0.185,
+      "y": 1.155,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1469
+    },
+    {
+      "x": 0.635,
+      "y": 1.266,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0261
+    },
+    {
+      "x": -1.326,
+      "y": -1.793,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0058
+    },
+    {
+      "x": 1.61,
+      "y": -3.08,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.01
+    },
+    {
+      "x": -0.261,
+      "y": -2.817,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.0556
+    },
+    {
+      "x": 0.855,
+      "y": -0.483,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0185
+    },
+    {
+      "x": -3.476,
+      "y": 0.113,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.3174
+    },
+    {
+      "x": 0.736,
+      "y": -0.496,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0026
+    },
+    {
+      "x": -1.489,
+      "y": 0.18,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1836
+    },
+    {
+      "x": 0.334,
+      "y": 2.282,
+      "cluster": 3,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.066
+    },
+    {
+      "x": 1.289,
+      "y": 0.128,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0249
+    },
+    {
+      "x": 0.893,
+      "y": -0.231,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0205
+    },
+    {
+      "x": 0.359,
+      "y": -0.654,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0012
+    },
+    {
+      "x": 0.921,
+      "y": 3.1,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0239
+    },
+    {
+      "x": -0.177,
+      "y": -0.373,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1463
+    },
+    {
+      "x": 1.892,
+      "y": -0.05,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0308
+    },
+    {
+      "x": -0.426,
+      "y": 0.779,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0095
+    },
+    {
+      "x": -0.146,
+      "y": -0.015,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1665
+    },
+    {
+      "x": 1.077,
+      "y": -0.255,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0126
+    },
+    {
+      "x": -0.239,
+      "y": 0.193,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.0994
+    },
+    {
+      "x": 0.518,
+      "y": -0.512,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0046
+    },
+    {
+      "x": 0.522,
+      "y": -0.342,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0062
+    },
+    {
+      "x": 1.856,
+      "y": -2.009,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0385
+    },
+    {
+      "x": -0.328,
+      "y": 0.205,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0351
+    },
+    {
+      "x": 0.108,
+      "y": -0.08,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0173
+    },
+    {
+      "x": 1.987,
+      "y": 0.079,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0146
+    },
+    {
+      "x": -1.79,
+      "y": -0.258,
+      "cluster": 1,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0027
+    },
+    {
+      "x": -0.707,
+      "y": 0.158,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.0942
+    },
+    {
+      "x": -0.297,
+      "y": 0.063,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.0985
+    },
+    {
+      "x": -1.168,
+      "y": 0.138,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.034
+    },
+    {
+      "x": 0.622,
+      "y": -1.248,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0194
+    },
+    {
+      "x": -0.811,
+      "y": -0.219,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0017
+    },
+    {
+      "x": -1.85,
+      "y": 0.075,
+      "cluster": 1,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0406
+    },
+    {
+      "x": 1.474,
+      "y": -0.264,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0038
+    },
+    {
+      "x": -0.036,
+      "y": -0.089,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1302
+    },
+    {
+      "x": -0.38,
+      "y": -0.003,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.0598
+    },
+    {
+      "x": -1.35,
+      "y": 0.172,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0445
+    },
+    {
+      "x": 4.647,
+      "y": -3.189,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0023
+    },
+    {
+      "x": 1.567,
+      "y": 0.184,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0065
+    },
+    {
+      "x": -0.087,
+      "y": -0.493,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0241
+    },
+    {
+      "x": -2.625,
+      "y": -0.099,
+      "cluster": 1,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0017
+    },
+    {
+      "x": 0.2,
+      "y": 0.17,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1914
+    },
+    {
+      "x": -1.26,
+      "y": -0.193,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.082
+    },
+    {
+      "x": 0.087,
+      "y": 0.296,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0073
+    },
+    {
+      "x": -0.676,
+      "y": -0.135,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0196
+    },
+    {
+      "x": 0.697,
+      "y": 0.021,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0071
+    },
+    {
+      "x": -0.673,
+      "y": 1.642,
+      "cluster": 3,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1258
+    },
+    {
+      "x": 0.92,
+      "y": -0.022,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0198
+    },
+    {
+      "x": 0.418,
+      "y": -0.214,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0062
+    },
+    {
+      "x": 0.713,
+      "y": -0.276,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0448
+    },
+    {
+      "x": 0.468,
+      "y": -0.665,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0102
+    },
+    {
+      "x": -3.793,
+      "y": -2.227,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.1794
+    },
+    {
+      "x": 0.115,
+      "y": 0.131,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0127
+    },
+    {
+      "x": 0.609,
+      "y": -0.418,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0193
+    },
+    {
+      "x": -0.937,
+      "y": 0.447,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1372
+    },
+    {
+      "x": 1.413,
+      "y": 1.104,
+      "cluster": 2,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0434
+    },
+    {
+      "x": 0.679,
+      "y": 0.467,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0255
+    },
+    {
+      "x": -1.594,
+      "y": 0.802,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.12
+    },
+    {
+      "x": 0.136,
+      "y": 0.082,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1203
+    },
+    {
+      "x": 0.317,
+      "y": -2.225,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0406
+    },
+    {
+      "x": 1.621,
+      "y": 0.28,
+      "cluster": 2,
+      "segment": "Moderate Responder",
+      "uplift": 0.1472
+    },
+    {
+      "x": -0.031,
+      "y": 0.324,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.16
+    },
+    {
+      "x": 0.46,
+      "y": 0.52,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0319
+    },
+    {
+      "x": 0.875,
+      "y": 2.905,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0291
+    },
+    {
+      "x": -1.03,
+      "y": -0.338,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.0734
+    },
+    {
+      "x": 0.543,
+      "y": -0.416,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0126
+    },
+    {
+      "x": -1.389,
+      "y": -0.038,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.1291
+    },
+    {
+      "x": 0.44,
+      "y": 0.413,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0296
+    },
+    {
+      "x": 1.942,
+      "y": -0.223,
+      "cluster": 2,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0022
+    },
+    {
+      "x": 2.033,
+      "y": -0.855,
+      "cluster": 3,
+      "segment": "Moderate Responder",
+      "uplift": 0.0621
+    },
+    {
+      "x": 0.346,
+      "y": 0.606,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0334
+    },
+    {
+      "x": -3.65,
+      "y": -0.179,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.4593
+    },
+    {
+      "x": 0.396,
+      "y": 0.764,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0245
+    },
+    {
+      "x": 0.218,
+      "y": -0.162,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0048
+    },
+    {
+      "x": 0.38,
+      "y": -0.289,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0463
+    },
+    {
+      "x": -0.41,
+      "y": -0.153,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.0767
+    },
+    {
+      "x": 0.959,
+      "y": -0.532,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0131
+    },
+    {
+      "x": 0.681,
+      "y": -0.981,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0121
+    },
+    {
+      "x": 0.771,
+      "y": -0.274,
+      "cluster": 2,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0149
+    },
+    {
+      "x": -0.758,
+      "y": -0.294,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.0719
+    },
+    {
+      "x": 1.448,
+      "y": -0.331,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.019
+    },
+    {
+      "x": -0.873,
+      "y": -0.685,
+      "cluster": 0,
+      "segment": "Persuadable",
+      "uplift": 0.2475
+    },
+    {
+      "x": 1.076,
+      "y": 1.449,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0195
+    },
+    {
+      "x": 1.326,
+      "y": -1.181,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0467
+    },
+    {
+      "x": 0.43,
+      "y": 0.049,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0293
+    },
+    {
+      "x": -3.585,
+      "y": 0.479,
+      "cluster": 1,
+      "segment": "Moderate Responder",
+      "uplift": 0.1129
+    },
+    {
+      "x": 0.994,
+      "y": -1.811,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0176
+    },
+    {
+      "x": -3.712,
+      "y": -0.095,
+      "cluster": 1,
+      "segment": "Moderate Responder",
+      "uplift": 0.0867
+    },
+    {
+      "x": -0.462,
+      "y": 0.303,
+      "cluster": 0,
+      "segment": "Persuadable",
+      "uplift": 0.1745
+    },
+    {
+      "x": -0.019,
+      "y": -0.084,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.0593
+    },
+    {
+      "x": 0.054,
+      "y": 0.307,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1693
+    },
+    {
+      "x": -0.091,
+      "y": -0.133,
+      "cluster": 0,
+      "segment": "Persuadable",
+      "uplift": 0.1543
+    },
+    {
+      "x": -3.9,
+      "y": 0.113,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.6405
+    },
+    {
+      "x": -0.429,
+      "y": 0.166,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.117
+    },
+    {
+      "x": -2.401,
+      "y": 0.014,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.1676
+    },
+    {
+      "x": 0.346,
+      "y": 0.176,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0221
+    },
+    {
+      "x": 1.129,
+      "y": -0.171,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0067
+    },
+    {
+      "x": 0.247,
+      "y": -0.199,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.003
+    },
+    {
+      "x": 0.9,
+      "y": -2.077,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.0916
+    },
+    {
+      "x": 1.536,
+      "y": -1.434,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0016
+    },
+    {
+      "x": -0.177,
+      "y": 0.053,
+      "cluster": 0,
+      "segment": "Persuadable",
+      "uplift": 0.1867
+    },
+    {
+      "x": 3.119,
+      "y": 0.938,
+      "cluster": 2,
+      "segment": "Persuadable",
+      "uplift": 0.1681
+    },
+    {
+      "x": 0.521,
+      "y": 0.24,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0216
+    },
+    {
+      "x": 0.915,
+      "y": -0.365,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.0886
+    },
+    {
+      "x": 1.232,
+      "y": 1.882,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0417
+    },
+    {
+      "x": 0.097,
+      "y": 0.276,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0008
+    },
+    {
+      "x": 0.315,
+      "y": 0.647,
+      "cluster": 2,
+      "segment": "Moderate Responder",
+      "uplift": 0.0639
+    },
+    {
+      "x": 0.085,
+      "y": -0.238,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0252
+    },
+    {
+      "x": 1.092,
+      "y": -0.358,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0107
+    },
+    {
+      "x": -1.336,
+      "y": 0.824,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0415
+    },
+    {
+      "x": 0.701,
+      "y": -0.331,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.0577
+    },
+    {
+      "x": 0.691,
+      "y": 0.005,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0052
+    },
+    {
+      "x": -0.179,
+      "y": 0.082,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.1168
+    },
+    {
+      "x": -0.749,
+      "y": 0.011,
+      "cluster": 0,
+      "segment": "Persuadable",
+      "uplift": 0.1839
+    },
+    {
+      "x": 0.321,
+      "y": -2.296,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0132
+    },
+    {
+      "x": -0.871,
+      "y": -0.034,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1672
+    },
+    {
+      "x": 0.065,
+      "y": -0.037,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0156
+    },
+    {
+      "x": -0.949,
+      "y": -0.335,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1959
+    },
+    {
+      "x": 0.899,
+      "y": 0.552,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.005
+    },
+    {
+      "x": 0.713,
+      "y": -0.629,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0205
+    },
+    {
+      "x": -0.477,
+      "y": -0.452,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1174
+    },
+    {
+      "x": 0.172,
+      "y": -0.418,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0133
+    },
+    {
+      "x": -0.287,
+      "y": 0.83,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.2501
+    },
+    {
+      "x": 1.171,
+      "y": 0.786,
+      "cluster": 2,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0296
+    },
+    {
+      "x": 1.779,
+      "y": 2.357,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0273
+    },
+    {
+      "x": 0.262,
+      "y": -0.021,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0047
+    },
+    {
+      "x": 0.275,
+      "y": -0.748,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.0777
+    },
+    {
+      "x": 1.263,
+      "y": -0.082,
+      "cluster": 3,
+      "segment": "Moderate Responder",
+      "uplift": 0.0807
+    },
+    {
+      "x": 0.347,
+      "y": -0.333,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0013
+    },
+    {
+      "x": -0.755,
+      "y": -0.472,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.0967
+    },
+    {
+      "x": 0.699,
+      "y": -0.745,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0189
+    },
+    {
+      "x": -3.43,
+      "y": -0.121,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.2593
+    },
+    {
+      "x": 0.84,
+      "y": -2.29,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0028
+    },
+    {
+      "x": -2.357,
+      "y": 0.446,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.1603
+    },
+    {
+      "x": 1.051,
+      "y": -0.115,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0187
+    },
+    {
+      "x": 0.575,
+      "y": 0.138,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0091
+    },
+    {
+      "x": -4.027,
+      "y": -0.582,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.4003
+    },
+    {
+      "x": 1.849,
+      "y": 0.473,
+      "cluster": 2,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0023
+    },
+    {
+      "x": 0.233,
+      "y": -0.095,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.0553
+    },
+    {
+      "x": 2.234,
+      "y": 0.577,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.003
+    },
+    {
+      "x": -3.815,
+      "y": -0.057,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.3857
+    },
+    {
+      "x": 1.495,
+      "y": 0.294,
+      "cluster": 3,
+      "segment": "Moderate Responder",
+      "uplift": 0.0544
+    },
+    {
+      "x": -1.67,
+      "y": -0.262,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0107
+    },
+    {
+      "x": 0.953,
+      "y": 0.694,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0436
+    },
+    {
+      "x": -1.907,
+      "y": 0.227,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.1952
+    },
+    {
+      "x": 0.045,
+      "y": 0.275,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0339
+    },
+    {
+      "x": -0.074,
+      "y": 0.405,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.2598
+    },
+    {
+      "x": -0.717,
+      "y": 0.216,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.087
+    },
+    {
+      "x": 1.165,
+      "y": 3.625,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0332
+    },
+    {
+      "x": 2.458,
+      "y": -1.099,
+      "cluster": 2,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0347
+    },
+    {
+      "x": 2.093,
+      "y": -2.257,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0433
+    },
+    {
+      "x": 0.144,
+      "y": 1.659,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.2028
+    },
+    {
+      "x": -0.357,
+      "y": -0.629,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1835
+    },
+    {
+      "x": 0.419,
+      "y": 0.238,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0257
+    },
+    {
+      "x": 0.95,
+      "y": -0.136,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.032
+    },
+    {
+      "x": 1.022,
+      "y": -0.835,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0192
+    },
+    {
+      "x": -1.72,
+      "y": 0.021,
+      "cluster": 0,
+      "segment": "Persuadable",
+      "uplift": 0.3658
+    },
+    {
+      "x": 2.396,
+      "y": -2.312,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0194
+    },
+    {
+      "x": -2.462,
+      "y": -0.115,
+      "cluster": 1,
+      "segment": "Moderate Responder",
+      "uplift": 0.0646
+    },
+    {
+      "x": 0.177,
+      "y": 0.072,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0333
+    },
+    {
+      "x": 0.202,
+      "y": -0.348,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0162
+    },
+    {
+      "x": 1.17,
+      "y": 0.059,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0039
+    },
+    {
+      "x": -0.031,
+      "y": -1.563,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0317
+    },
+    {
+      "x": -0.523,
+      "y": -0.581,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1184
+    },
+    {
+      "x": 0.159,
+      "y": -0.146,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0425
+    },
+    {
+      "x": -3.227,
+      "y": 0.321,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.2224
+    },
+    {
+      "x": 1.688,
+      "y": -1.543,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0116
+    },
+    {
+      "x": 0.506,
+      "y": 0.55,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0242
+    },
+    {
+      "x": 1.736,
+      "y": -0.811,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0113
+    },
+    {
+      "x": 0.395,
+      "y": 0.335,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0326
+    },
+    {
+      "x": -0.174,
+      "y": 0.208,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.2061
+    },
+    {
+      "x": 1.896,
+      "y": -1.531,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0016
+    },
+    {
+      "x": 1.646,
+      "y": -1.1,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0375
+    },
+    {
+      "x": 0.745,
+      "y": -0.067,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0054
+    },
+    {
+      "x": -3.867,
+      "y": 0.077,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.6421
+    },
+    {
+      "x": 0.013,
+      "y": 0.717,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0114
+    },
+    {
+      "x": -0.08,
+      "y": 4.837,
+      "cluster": 3,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.0616
+    },
+    {
+      "x": 0.536,
+      "y": -1.646,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0397
+    },
+    {
+      "x": -0.167,
+      "y": -0.377,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0418
+    },
+    {
+      "x": -0.312,
+      "y": -0.838,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1702
+    },
+    {
+      "x": 0.089,
+      "y": -2.398,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0222
+    },
+    {
+      "x": 0.566,
+      "y": -1.67,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0313
+    },
+    {
+      "x": -3.77,
+      "y": 1.528,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.2669
+    },
+    {
+      "x": 1.255,
+      "y": 1.782,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0285
+    },
+    {
+      "x": -3.065,
+      "y": -0.148,
+      "cluster": 1,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.2348
+    },
+    {
+      "x": 1.345,
+      "y": 0.036,
+      "cluster": 3,
+      "segment": "Moderate Responder",
+      "uplift": 0.1254
+    },
+    {
+      "x": 0.387,
+      "y": -0.291,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0079
+    },
+    {
+      "x": -0.266,
+      "y": -0.118,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.141
+    },
+    {
+      "x": 1.199,
+      "y": 0.044,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.025
+    },
+    {
+      "x": 0.624,
+      "y": -0.11,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0069
+    },
+    {
+      "x": 0.56,
+      "y": 0.679,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0325
+    },
+    {
+      "x": -0.935,
+      "y": -0.06,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.1009
+    },
+    {
+      "x": 0.17,
+      "y": -0.553,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0134
+    },
+    {
+      "x": 0.476,
+      "y": 0.622,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0195
+    },
+    {
+      "x": -1.526,
+      "y": 1.019,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0446
+    },
+    {
+      "x": 1.542,
+      "y": -0.529,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.03
+    },
+    {
+      "x": 0.486,
+      "y": 0.248,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0428
+    },
+    {
+      "x": 0.001,
+      "y": -0.035,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1075
+    },
+    {
+      "x": 2.912,
+      "y": 1.442,
+      "cluster": 2,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.0905
+    },
+    {
+      "x": 0.436,
+      "y": -0.122,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0023
+    },
+    {
+      "x": -0.583,
+      "y": -0.141,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0241
+    },
+    {
+      "x": -3.671,
+      "y": 1.1,
+      "cluster": 1,
+      "segment": "Moderate Responder",
+      "uplift": 0.0924
+    },
+    {
+      "x": -1.454,
+      "y": -0.177,
+      "cluster": 0,
+      "segment": "Persuadable",
+      "uplift": 0.1541
+    },
+    {
+      "x": 1.22,
+      "y": -0.059,
+      "cluster": 3,
+      "segment": "Moderate Responder",
+      "uplift": 0.0673
+    },
+    {
+      "x": 0.38,
+      "y": 0.681,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0391
+    },
+    {
+      "x": 0.224,
+      "y": -0.391,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0492
+    },
+    {
+      "x": -0.725,
+      "y": 0.004,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.041
+    },
+    {
+      "x": 1.021,
+      "y": 0.492,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0184
+    },
+    {
+      "x": 0.896,
+      "y": 0.296,
+      "cluster": 3,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.2158
+    },
+    {
+      "x": -0.1,
+      "y": -0.448,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.0555
+    },
+    {
+      "x": 0.776,
+      "y": -0.009,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0075
+    },
+    {
+      "x": 0.179,
+      "y": 0.401,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.0617
+    },
+    {
+      "x": -3.591,
+      "y": 0.414,
+      "cluster": 1,
+      "segment": "Moderate Responder",
+      "uplift": 0.0868
+    },
+    {
+      "x": 0.367,
+      "y": 0.007,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.012
+    },
+    {
+      "x": -2.333,
+      "y": -1.539,
+      "cluster": 1,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1373
+    },
+    {
+      "x": 1.243,
+      "y": 2.501,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0461
+    },
+    {
+      "x": -0.76,
+      "y": 0.054,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1658
+    },
+    {
+      "x": 1.288,
+      "y": -0.209,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0063
+    },
+    {
+      "x": 1.004,
+      "y": -0.85,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0017
+    },
+    {
+      "x": -3.597,
+      "y": 0.136,
+      "cluster": 1,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1819
+    },
+    {
+      "x": 0.05,
+      "y": -2.634,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0101
+    },
+    {
+      "x": 1.261,
+      "y": -0.878,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0083
+    },
+    {
+      "x": 0.7,
+      "y": -0.276,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0156
+    },
+    {
+      "x": -0.782,
+      "y": 0.462,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0013
+    },
+    {
+      "x": 0.928,
+      "y": -0.002,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0077
+    },
+    {
+      "x": -0.295,
+      "y": 0.122,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.1305
+    },
+    {
+      "x": -3.781,
+      "y": 0.415,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.3309
+    },
+    {
+      "x": 0.456,
+      "y": -0.168,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0252
+    },
+    {
+      "x": -0.058,
+      "y": -0.231,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.034
+    },
+    {
+      "x": -3.27,
+      "y": 0.261,
+      "cluster": 1,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.3255
+    },
+    {
+      "x": -1.155,
+      "y": 0.153,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1797
+    },
+    {
+      "x": -0.458,
+      "y": -0.024,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0143
+    },
+    {
+      "x": 0.063,
+      "y": 2.165,
+      "cluster": 0,
+      "segment": "Persuadable",
+      "uplift": 0.1614
+    },
+    {
+      "x": 0.811,
+      "y": -0.327,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0475
+    },
+    {
+      "x": -1.088,
+      "y": 1.41,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1097
+    },
+    {
+      "x": 1.875,
+      "y": 2.306,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0224
+    },
+    {
+      "x": 0.539,
+      "y": -2.109,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0127
+    },
+    {
+      "x": -1.859,
+      "y": 0.123,
+      "cluster": 1,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.0898
+    },
+    {
+      "x": -0.48,
+      "y": -0.382,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0486
+    },
+    {
+      "x": 0.258,
+      "y": 0.129,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.0604
+    },
+    {
+      "x": 1.103,
+      "y": 0.195,
+      "cluster": 3,
+      "segment": "Moderate Responder",
+      "uplift": 0.122
+    },
+    {
+      "x": 0.369,
+      "y": -1.021,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.0748
+    },
+    {
+      "x": 0.472,
+      "y": 0.182,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0376
+    },
+    {
+      "x": 1.081,
+      "y": 0.759,
+      "cluster": 3,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.0243
+    },
+    {
+      "x": -1.575,
+      "y": 0.198,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.137
+    },
+    {
+      "x": -2.179,
+      "y": 0.875,
+      "cluster": 1,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0273
+    },
+    {
+      "x": 1.0,
+      "y": -1.999,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": -0.012
+    },
+    {
+      "x": -0.511,
+      "y": -0.139,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.1099
+    },
+    {
+      "x": -3.839,
+      "y": 0.388,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.6021
+    },
+    {
+      "x": -0.241,
+      "y": -0.511,
+      "cluster": 0,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1463
+    },
+    {
+      "x": -1.968,
+      "y": -0.31,
+      "cluster": 1,
+      "segment": "Do-Not-Disturb",
+      "uplift": -0.1477
+    },
+    {
+      "x": -3.136,
+      "y": 0.154,
+      "cluster": 1,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.042
+    },
+    {
+      "x": -0.011,
+      "y": 0.169,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.1491
+    },
+    {
+      "x": -0.252,
+      "y": -0.299,
+      "cluster": 0,
+      "segment": "Sure Thing / Neutral",
+      "uplift": 0.0284
+    },
+    {
+      "x": -0.119,
+      "y": -0.923,
+      "cluster": 0,
+      "segment": "Moderate Responder",
+      "uplift": 0.0541
+    },
+    {
+      "x": -3.432,
+      "y": 0.02,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.2326
+    },
+    {
+      "x": -4.086,
+      "y": -0.445,
+      "cluster": 1,
+      "segment": "Persuadable",
+      "uplift": 0.4583
+    }
+  ],
+  "top_customers": [
+    {
+      "customer_id": 948,
+      "uplift_x": 0.7268,
+      "uplift_t": 0.6876999735832214,
+      "p_treated": 0.757099986076355,
+      "p_control": 0.06939999759197235,
+      "segment": "Persuadable",
+      "purchase_frequency": 4,
+      "avg_basket_value": 2.8491,
+      "rfm_score": 0.0788,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 173,
+      "uplift_x": 0.7263,
+      "uplift_t": 0.692799985408783,
+      "p_treated": 0.7835000157356262,
+      "p_control": 0.09070000052452087,
+      "segment": "Persuadable",
+      "purchase_frequency": 10,
+      "avg_basket_value": 2.9009,
+      "rfm_score": 0.0812,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 2249,
+      "uplift_x": 0.7261,
+      "uplift_t": 0.6751999855041504,
+      "p_treated": 0.757099986076355,
+      "p_control": 0.08190000057220459,
+      "segment": "Persuadable",
+      "purchase_frequency": 3,
+      "avg_basket_value": 2.8361,
+      "rfm_score": 0.0783,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 1478,
+      "uplift_x": 0.7033,
+      "uplift_t": 0.7440999746322632,
+      "p_treated": 0.8579000234603882,
+      "p_control": 0.1137000024318695,
+      "segment": "Persuadable",
+      "purchase_frequency": 6,
+      "avg_basket_value": 2.953,
+      "rfm_score": 0.0804,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 1551,
+      "uplift_x": 0.6812,
+      "uplift_t": 0.6236000061035156,
+      "p_treated": 0.8294000029563904,
+      "p_control": 0.20579999685287476,
+      "segment": "Persuadable",
+      "purchase_frequency": 17,
+      "avg_basket_value": 2.7606,
+      "rfm_score": 0.0821,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 1,
+      "purchase": 1
+    },
+    {
+      "customer_id": 1184,
+      "uplift_x": 0.6433,
+      "uplift_t": 0.7035999894142151,
+      "p_treated": 0.8205000162124634,
+      "p_control": 0.1168999969959259,
+      "segment": "Persuadable",
+      "purchase_frequency": 12,
+      "avg_basket_value": 3.1706,
+      "rfm_score": 0.0845,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 1,
+      "purchase": 1
+    },
+    {
+      "customer_id": 2384,
+      "uplift_x": 0.6421,
+      "uplift_t": 0.6588000059127808,
+      "p_treated": 0.8989999890327454,
+      "p_control": 0.2401999980211258,
+      "segment": "Persuadable",
+      "purchase_frequency": 18,
+      "avg_basket_value": 2.8159,
+      "rfm_score": 0.083,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 1,
+      "purchase": 1
+    },
+    {
+      "customer_id": 102,
+      "uplift_x": 0.6405,
+      "uplift_t": 0.6527000069618225,
+      "p_treated": 0.734499990940094,
+      "p_control": 0.08190000057220459,
+      "segment": "Persuadable",
+      "purchase_frequency": 8,
+      "avg_basket_value": 2.8758,
+      "rfm_score": 0.0803,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 1516,
+      "uplift_x": 0.6397,
+      "uplift_t": 0.5710999965667725,
+      "p_treated": 0.6880999803543091,
+      "p_control": 0.11699999868869781,
+      "segment": "Persuadable",
+      "purchase_frequency": 15,
+      "avg_basket_value": 2.7891,
+      "rfm_score": 0.0818,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 657,
+      "uplift_x": 0.6259,
+      "uplift_t": 0.19179999828338623,
+      "p_treated": 0.8389999866485596,
+      "p_control": 0.6471999883651733,
+      "segment": "Persuadable",
+      "purchase_frequency": 18,
+      "avg_basket_value": 2.7913,
+      "rfm_score": 0.0827,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 1
+    },
+    {
+      "customer_id": 1610,
+      "uplift_x": 0.6212,
+      "uplift_t": 0.6779000163078308,
+      "p_treated": 0.733299970626831,
+      "p_control": 0.055399999022483826,
+      "segment": "Persuadable",
+      "purchase_frequency": 11,
+      "avg_basket_value": 3.1036,
+      "rfm_score": 0.0835,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 1411,
+      "uplift_x": 0.6021,
+      "uplift_t": 0.5964000225067139,
+      "p_treated": 0.7314000129699707,
+      "p_control": 0.13500000536441803,
+      "segment": "Persuadable",
+      "purchase_frequency": 6,
+      "avg_basket_value": 3.3723,
+      "rfm_score": 0.0845,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 1472,
+      "uplift_x": 0.5963,
+      "uplift_t": 0.5637999773025513,
+      "p_treated": 0.7297000288963318,
+      "p_control": 0.16599999368190765,
+      "segment": "Persuadable",
+      "purchase_frequency": 4,
+      "avg_basket_value": 3.5939,
+      "rfm_score": 0.086,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 689,
+      "uplift_x": 0.5837,
+      "uplift_t": 0.7245000004768372,
+      "p_treated": 0.7991999983787537,
+      "p_control": 0.07479999959468842,
+      "segment": "Persuadable",
+      "purchase_frequency": 3,
+      "avg_basket_value": 1.448,
+      "rfm_score": 0.0649,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 494,
+      "uplift_x": 0.5739,
+      "uplift_t": 0.6689000129699707,
+      "p_treated": 0.7857999801635742,
+      "p_control": 0.1168999969959259,
+      "segment": "Persuadable",
+      "purchase_frequency": 1,
+      "avg_basket_value": 2.0425,
+      "rfm_score": 0.07,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 298,
+      "uplift_x": 0.5731,
+      "uplift_t": 0.6876999735832214,
+      "p_treated": 0.7857999801635742,
+      "p_control": 0.09809999912977219,
+      "segment": "Persuadable",
+      "purchase_frequency": 7,
+      "avg_basket_value": 2.0629,
+      "rfm_score": 0.0722,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 1052,
+      "uplift_x": 0.571,
+      "uplift_t": 0.6779999732971191,
+      "p_treated": 0.8217999935150146,
+      "p_control": 0.14380000531673431,
+      "segment": "Persuadable",
+      "purchase_frequency": 7,
+      "avg_basket_value": 2.34,
+      "rfm_score": 0.0748,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 958,
+      "uplift_x": 0.5708,
+      "uplift_t": 0.4729999899864197,
+      "p_treated": 0.8593999743461609,
+      "p_control": 0.3864000141620636,
+      "segment": "Persuadable",
+      "purchase_frequency": 10,
+      "avg_basket_value": 2.8795,
+      "rfm_score": 0.081,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 1
+    },
+    {
+      "customer_id": 2417,
+      "uplift_x": 0.5645,
+      "uplift_t": 0.3953000009059906,
+      "p_treated": 0.8695999979972839,
+      "p_control": 0.47429999709129333,
+      "segment": "Persuadable",
+      "purchase_frequency": 8,
+      "avg_basket_value": 2.9902,
+      "rfm_score": 0.0814,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 1
+    },
+    {
+      "customer_id": 2150,
+      "uplift_x": 0.5644,
+      "uplift_t": 0.6786999702453613,
+      "p_treated": 0.8331999778747559,
+      "p_control": 0.15449999272823334,
+      "segment": "Persuadable",
+      "purchase_frequency": 8,
+      "avg_basket_value": 1.8242,
+      "rfm_score": 0.0702,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 995,
+      "uplift_x": 0.5565,
+      "uplift_t": 0.5034999847412109,
+      "p_treated": 0.8422999978065491,
+      "p_control": 0.33880001306533813,
+      "segment": "Persuadable",
+      "purchase_frequency": 19,
+      "avg_basket_value": 3.1527,
+      "rfm_score": 0.0866,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 1,
+      "purchase": 1
+    },
+    {
+      "customer_id": 1674,
+      "uplift_x": 0.5553,
+      "uplift_t": 0.5611000061035156,
+      "p_treated": 0.8651999831199646,
+      "p_control": 0.30399999022483826,
+      "segment": "Persuadable",
+      "purchase_frequency": 8,
+      "avg_basket_value": 1.5035,
+      "rfm_score": 0.0671,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 1212,
+      "uplift_x": 0.5491,
+      "uplift_t": 0.24070000648498535,
+      "p_treated": 0.776199996471405,
+      "p_control": 0.5354999899864197,
+      "segment": "Persuadable",
+      "purchase_frequency": 5,
+      "avg_basket_value": 2.2096,
+      "rfm_score": 0.0729,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 1
+    },
+    {
+      "customer_id": 522,
+      "uplift_x": 0.5462,
+      "uplift_t": 0.3734000027179718,
+      "p_treated": 0.6402000188827515,
+      "p_control": 0.2667999863624573,
+      "segment": "Persuadable",
+      "purchase_frequency": 3,
+      "avg_basket_value": 3.6675,
+      "rfm_score": 0.0864,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 1150,
+      "uplift_x": 0.5379,
+      "uplift_t": 0.4790000021457672,
+      "p_treated": 0.7904999852180481,
+      "p_control": 0.31150001287460327,
+      "segment": "Persuadable",
+      "purchase_frequency": 14,
+      "avg_basket_value": 2.9872,
+      "rfm_score": 0.0833,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 1327,
+      "uplift_x": 0.5291,
+      "uplift_t": 0.5432999730110168,
+      "p_treated": 0.7222999930381775,
+      "p_control": 0.17890000343322754,
+      "segment": "Persuadable",
+      "purchase_frequency": 9,
+      "avg_basket_value": 2.4222,
+      "rfm_score": 0.0763,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 819,
+      "uplift_x": 0.522,
+      "uplift_t": 0.2159000039100647,
+      "p_treated": 0.6611999869346619,
+      "p_control": 0.4453999996185303,
+      "segment": "Persuadable",
+      "purchase_frequency": 5,
+      "avg_basket_value": 3.3316,
+      "rfm_score": 0.0838,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 1
+    },
+    {
+      "customer_id": 2463,
+      "uplift_x": 0.517,
+      "uplift_t": 0.5705000162124634,
+      "p_treated": 0.6582000255584717,
+      "p_control": 0.0877000018954277,
+      "segment": "Persuadable",
+      "purchase_frequency": 12,
+      "avg_basket_value": 2.597,
+      "rfm_score": 0.0789,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 2246,
+      "uplift_x": 0.5161,
+      "uplift_t": 0.41920000314712524,
+      "p_treated": 0.5200999975204468,
+      "p_control": 0.10100000351667404,
+      "segment": "Persuadable",
+      "purchase_frequency": 5,
+      "avg_basket_value": 3.8717,
+      "rfm_score": 0.089,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 1603,
+      "uplift_x": 0.513,
+      "uplift_t": 0.6557000279426575,
+      "p_treated": 0.7865999937057495,
+      "p_control": 0.13089999556541443,
+      "segment": "Persuadable",
+      "purchase_frequency": 11,
+      "avg_basket_value": 2.1423,
+      "rfm_score": 0.0742,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 12,
+      "uplift_x": 0.5091,
+      "uplift_t": 0.45719999074935913,
+      "p_treated": 0.6259999871253967,
+      "p_control": 0.1687999963760376,
+      "segment": "Persuadable",
+      "purchase_frequency": 7,
+      "avg_basket_value": 3.0251,
+      "rfm_score": 0.0815,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 1934,
+      "uplift_x": 0.4781,
+      "uplift_t": 0.34200000762939453,
+      "p_treated": 0.6782000064849854,
+      "p_control": 0.3361000120639801,
+      "segment": "Persuadable",
+      "purchase_frequency": 15,
+      "avg_basket_value": 2.4021,
+      "rfm_score": 0.078,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 872,
+      "uplift_x": 0.4646,
+      "uplift_t": -0.006200000178068876,
+      "p_treated": 0.7451000213623047,
+      "p_control": 0.7512999773025513,
+      "segment": "Persuadable",
+      "purchase_frequency": 8,
+      "avg_basket_value": 3.5549,
+      "rfm_score": 0.0869,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 1
+    },
+    {
+      "customer_id": 1601,
+      "uplift_x": 0.4593,
+      "uplift_t": 0.35920000076293945,
+      "p_treated": 0.769599974155426,
+      "p_control": 0.41040000319480896,
+      "segment": "Persuadable",
+      "purchase_frequency": 20,
+      "avg_basket_value": 2.4367,
+      "rfm_score": 0.08,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 1,
+      "purchase": 1
+    },
+    {
+      "customer_id": 11,
+      "uplift_x": 0.4583,
+      "uplift_t": 0.8270999789237976,
+      "p_treated": 0.9053999781608582,
+      "p_control": 0.07829999923706055,
+      "segment": "Persuadable",
+      "purchase_frequency": 5,
+      "avg_basket_value": 1.855,
+      "rfm_score": 0.0695,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 130,
+      "uplift_x": 0.4506,
+      "uplift_t": 0.2946999967098236,
+      "p_treated": 0.4462999999523163,
+      "p_control": 0.15160000324249268,
+      "segment": "Persuadable",
+      "purchase_frequency": 20,
+      "avg_basket_value": 3.3882,
+      "rfm_score": 0.0892,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 2409,
+      "uplift_x": 0.4486,
+      "uplift_t": 0.3449000120162964,
+      "p_treated": 0.8331999778747559,
+      "p_control": 0.48829999566078186,
+      "segment": "Persuadable",
+      "purchase_frequency": 7,
+      "avg_basket_value": 2.4064,
+      "rfm_score": 0.0755,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 1
+    },
+    {
+      "customer_id": 1199,
+      "uplift_x": 0.4473,
+      "uplift_t": 0.744700014591217,
+      "p_treated": 0.8417999744415283,
+      "p_control": 0.09709999710321426,
+      "segment": "Persuadable",
+      "purchase_frequency": 7,
+      "avg_basket_value": 3.4802,
+      "rfm_score": 0.0858,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 2365,
+      "uplift_x": 0.4468,
+      "uplift_t": 0.6069999933242798,
+      "p_treated": 0.6841999888420105,
+      "p_control": 0.07729999721050262,
+      "segment": "Persuadable",
+      "purchase_frequency": 7,
+      "avg_basket_value": 2.6138,
+      "rfm_score": 0.0775,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 1757,
+      "uplift_x": 0.4421,
+      "uplift_t": 0.37229999899864197,
+      "p_treated": 0.616599977016449,
+      "p_control": 0.2443999946117401,
+      "segment": "Persuadable",
+      "purchase_frequency": 10,
+      "avg_basket_value": 4.0824,
+      "rfm_score": 0.0926,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 359,
+      "uplift_x": 0.4413,
+      "uplift_t": 0.6040999889373779,
+      "p_treated": 0.819599986076355,
+      "p_control": 0.21549999713897705,
+      "segment": "Persuadable",
+      "purchase_frequency": 2,
+      "avg_basket_value": 2.4693,
+      "rfm_score": 0.0745,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 1365,
+      "uplift_x": 0.4402,
+      "uplift_t": 0.7077000141143799,
+      "p_treated": 0.810699999332428,
+      "p_control": 0.10300000011920929,
+      "segment": "Persuadable",
+      "purchase_frequency": 9,
+      "avg_basket_value": 1.8845,
+      "rfm_score": 0.0711,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 272,
+      "uplift_x": 0.4401,
+      "uplift_t": 0.5993000268936157,
+      "p_treated": 0.6728000044822693,
+      "p_control": 0.07349999994039536,
+      "segment": "Persuadable",
+      "purchase_frequency": 7,
+      "avg_basket_value": 3.0894,
+      "rfm_score": 0.0821,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 310,
+      "uplift_x": 0.4391,
+      "uplift_t": 0.08540000021457672,
+      "p_treated": 0.7020000219345093,
+      "p_control": 0.616599977016449,
+      "segment": "Persuadable",
+      "purchase_frequency": 5,
+      "avg_basket_value": 2.5243,
+      "rfm_score": 0.076,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 1
+    },
+    {
+      "customer_id": 1455,
+      "uplift_x": 0.4336,
+      "uplift_t": 0.635699987411499,
+      "p_treated": 0.7710999846458435,
+      "p_control": 0.13539999723434448,
+      "segment": "Persuadable",
+      "purchase_frequency": 14,
+      "avg_basket_value": 3.505,
+      "rfm_score": 0.0883,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 500,
+      "uplift_x": 0.4305,
+      "uplift_t": 0.7121999859809875,
+      "p_treated": 0.7936000227928162,
+      "p_control": 0.08139999955892563,
+      "segment": "Persuadable",
+      "purchase_frequency": 5,
+      "avg_basket_value": 2.4234,
+      "rfm_score": 0.075,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 2422,
+      "uplift_x": 0.426,
+      "uplift_t": 0.5494999885559082,
+      "p_treated": 0.6942999958992004,
+      "p_control": 0.14480000734329224,
+      "segment": "Persuadable",
+      "purchase_frequency": 5,
+      "avg_basket_value": 3.4399,
+      "rfm_score": 0.0848,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 440,
+      "uplift_x": 0.4229,
+      "uplift_t": 0.5192999839782715,
+      "p_treated": 0.6639000177383423,
+      "p_control": 0.1446000039577484,
+      "segment": "Persuadable",
+      "purchase_frequency": 6,
+      "avg_basket_value": 3.1067,
+      "rfm_score": 0.0819,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 423,
+      "uplift_x": 0.4219,
+      "uplift_t": 0.3970000147819519,
+      "p_treated": 0.5587000250816345,
+      "p_control": 0.16169999539852142,
+      "segment": "Persuadable",
+      "purchase_frequency": 14,
+      "avg_basket_value": 1.9901,
+      "rfm_score": 0.0737,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 874,
+      "uplift_x": 0.4209,
+      "uplift_t": 0.133200004696846,
+      "p_treated": 0.4668999910354614,
+      "p_control": 0.3336000144481659,
+      "segment": "Persuadable",
+      "purchase_frequency": 5,
+      "avg_basket_value": 3.9682,
+      "rfm_score": 0.0899,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 363,
+      "uplift_x": 0.419,
+      "uplift_t": 0.2953000068664551,
+      "p_treated": 0.5719000101089478,
+      "p_control": 0.27649998664855957,
+      "segment": "Persuadable",
+      "purchase_frequency": 4,
+      "avg_basket_value": 2.2783,
+      "rfm_score": 0.0733,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 295,
+      "uplift_x": 0.4135,
+      "uplift_t": 0.11180000007152557,
+      "p_treated": 0.6327000260353088,
+      "p_control": 0.5209000110626221,
+      "segment": "Persuadable",
+      "purchase_frequency": 4,
+      "avg_basket_value": 3.2471,
+      "rfm_score": 0.0826,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 1
+    },
+    {
+      "customer_id": 870,
+      "uplift_x": 0.4109,
+      "uplift_t": 0.5680999755859375,
+      "p_treated": 0.65829998254776,
+      "p_control": 0.09019999951124191,
+      "segment": "Persuadable",
+      "purchase_frequency": 12,
+      "avg_basket_value": 2.6529,
+      "rfm_score": 0.0795,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 2306,
+      "uplift_x": 0.4003,
+      "uplift_t": 0.6281999945640564,
+      "p_treated": 0.8130999803543091,
+      "p_control": 0.18490000069141388,
+      "segment": "Persuadable",
+      "purchase_frequency": 8,
+      "avg_basket_value": 1.6332,
+      "rfm_score": 0.0683,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 2201,
+      "uplift_x": 0.3977,
+      "uplift_t": 0.7059999704360962,
+      "p_treated": 0.8037999868392944,
+      "p_control": 0.09780000150203705,
+      "segment": "Persuadable",
+      "purchase_frequency": 2,
+      "avg_basket_value": 2.2925,
+      "rfm_score": 0.0728,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 651,
+      "uplift_x": 0.3918,
+      "uplift_t": 0.5181999802589417,
+      "p_treated": 0.8360000252723694,
+      "p_control": 0.31779998540878296,
+      "segment": "Persuadable",
+      "purchase_frequency": 8,
+      "avg_basket_value": 2.5911,
+      "rfm_score": 0.0776,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 783,
+      "uplift_x": 0.3857,
+      "uplift_t": 0.2630000114440918,
+      "p_treated": 0.6398000121116638,
+      "p_control": 0.37689998745918274,
+      "segment": "Persuadable",
+      "purchase_frequency": 17,
+      "avg_basket_value": 2.5996,
+      "rfm_score": 0.0806,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 2265,
+      "uplift_x": 0.3728,
+      "uplift_t": 0.6315000057220459,
+      "p_treated": 0.6820999979972839,
+      "p_control": 0.05050000175833702,
+      "segment": "Persuadable",
+      "purchase_frequency": 3,
+      "avg_basket_value": 3.872,
+      "rfm_score": 0.0883,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 1309,
+      "uplift_x": 0.3698,
+      "uplift_t": 0.3521000146865845,
+      "p_treated": 0.6430000066757202,
+      "p_control": 0.29089999198913574,
+      "segment": "Persuadable",
+      "purchase_frequency": 9,
+      "avg_basket_value": 3.1696,
+      "rfm_score": 0.0835,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 313,
+      "uplift_x": 0.3681,
+      "uplift_t": 0.31310001015663147,
+      "p_treated": 0.5221999883651733,
+      "p_control": 0.20909999310970306,
+      "segment": "Persuadable",
+      "purchase_frequency": 4,
+      "avg_basket_value": 2.4353,
+      "rfm_score": 0.0748,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 599,
+      "uplift_x": 0.3658,
+      "uplift_t": 0.6940000057220459,
+      "p_treated": 0.9132000207901001,
+      "p_control": 0.219200000166893,
+      "segment": "Persuadable",
+      "purchase_frequency": 5,
+      "avg_basket_value": 2.9088,
+      "rfm_score": 0.2563,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 1323,
+      "uplift_x": 0.3567,
+      "uplift_t": 0.17329999804496765,
+      "p_treated": 0.6430000066757202,
+      "p_control": 0.46970000863075256,
+      "segment": "Persuadable",
+      "purchase_frequency": 10,
+      "avg_basket_value": 3.1347,
+      "rfm_score": 0.0835,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 1
+    },
+    {
+      "customer_id": 1897,
+      "uplift_x": 0.3521,
+      "uplift_t": 0.6385999917984009,
+      "p_treated": 0.7032999992370605,
+      "p_control": 0.06469999998807907,
+      "segment": "Persuadable",
+      "purchase_frequency": 1,
+      "avg_basket_value": 3.916,
+      "rfm_score": 0.0881,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 2052,
+      "uplift_x": 0.3428,
+      "uplift_t": 0.45399999618530273,
+      "p_treated": 0.697700023651123,
+      "p_control": 0.243599995970726,
+      "segment": "Persuadable",
+      "purchase_frequency": 6,
+      "avg_basket_value": 2.5352,
+      "rfm_score": 0.0764,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 1322,
+      "uplift_x": 0.3395,
+      "uplift_t": 0.31439998745918274,
+      "p_treated": 0.5056999921798706,
+      "p_control": 0.19130000472068787,
+      "segment": "Persuadable",
+      "purchase_frequency": 15,
+      "avg_basket_value": 3.3375,
+      "rfm_score": 0.087,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 1
+    },
+    {
+      "customer_id": 455,
+      "uplift_x": 0.3357,
+      "uplift_t": -0.06369999796152115,
+      "p_treated": 0.6208999752998352,
+      "p_control": 0.6847000122070312,
+      "segment": "Persuadable",
+      "purchase_frequency": 24,
+      "avg_basket_value": 3.6297,
+      "rfm_score": 0.0928,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 1
+    },
+    {
+      "customer_id": 1028,
+      "uplift_x": 0.3352,
+      "uplift_t": 0.7297999858856201,
+      "p_treated": 0.8363000154495239,
+      "p_control": 0.10649999976158142,
+      "segment": "Persuadable",
+      "purchase_frequency": 12,
+      "avg_basket_value": 1.7416,
+      "rfm_score": 0.0707,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 1275,
+      "uplift_x": 0.3316,
+      "uplift_t": 0.6035000085830688,
+      "p_treated": 0.685699999332428,
+      "p_control": 0.08219999819993973,
+      "segment": "Persuadable",
+      "purchase_frequency": 8,
+      "avg_basket_value": 2.2938,
+      "rfm_score": 0.0747,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 1144,
+      "uplift_x": 0.3309,
+      "uplift_t": 0.15850000083446503,
+      "p_treated": 0.4343000054359436,
+      "p_control": 0.27570000290870667,
+      "segment": "Persuadable",
+      "purchase_frequency": 21,
+      "avg_basket_value": 3.4246,
+      "rfm_score": 0.0898,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 1
+    },
+    {
+      "customer_id": 1059,
+      "uplift_x": 0.3303,
+      "uplift_t": 0.7904999852180481,
+      "p_treated": 0.8396000266075134,
+      "p_control": 0.04919999837875366,
+      "segment": "Persuadable",
+      "purchase_frequency": 5,
+      "avg_basket_value": 2.0831,
+      "rfm_score": 0.0717,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 416,
+      "uplift_x": 0.3256,
+      "uplift_t": 0.5051000118255615,
+      "p_treated": 0.8820000290870667,
+      "p_control": 0.37689998745918274,
+      "segment": "Persuadable",
+      "purchase_frequency": 29,
+      "avg_basket_value": 2.5285,
+      "rfm_score": 0.0838,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 2054,
+      "uplift_x": 0.3222,
+      "uplift_t": 0.23360000550746918,
+      "p_treated": 0.6766999959945679,
+      "p_control": 0.4431000053882599,
+      "segment": "Persuadable",
+      "purchase_frequency": 24,
+      "avg_basket_value": 2.6719,
+      "rfm_score": 0.0835,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 1
+    },
+    {
+      "customer_id": 2177,
+      "uplift_x": 0.319,
+      "uplift_t": 0.588699996471405,
+      "p_treated": 0.6640999913215637,
+      "p_control": 0.07540000230073929,
+      "segment": "Persuadable",
+      "purchase_frequency": 3,
+      "avg_basket_value": 3.0341,
+      "rfm_score": 0.1369,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 1482,
+      "uplift_x": 0.3174,
+      "uplift_t": 0.24449999630451202,
+      "p_treated": 0.5914000272750854,
+      "p_control": 0.34689998626708984,
+      "segment": "Persuadable",
+      "purchase_frequency": 18,
+      "avg_basket_value": 2.9612,
+      "rfm_score": 0.0977,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 821,
+      "uplift_x": 0.3138,
+      "uplift_t": 0.3544999957084656,
+      "p_treated": 0.6991999745368958,
+      "p_control": 0.34459999203681946,
+      "segment": "Persuadable",
+      "purchase_frequency": 17,
+      "avg_basket_value": 8.1502,
+      "rfm_score": 0.2308,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 2067,
+      "uplift_x": 0.3129,
+      "uplift_t": 0.19939999282360077,
+      "p_treated": 0.6791999936103821,
+      "p_control": 0.4796999990940094,
+      "segment": "Persuadable",
+      "purchase_frequency": 5,
+      "avg_basket_value": 1.9755,
+      "rfm_score": 0.0707,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 1
+    },
+    {
+      "customer_id": 234,
+      "uplift_x": 0.3079,
+      "uplift_t": 0.09719999879598618,
+      "p_treated": 0.5990999937057495,
+      "p_control": 0.5019000172615051,
+      "segment": "Persuadable",
+      "purchase_frequency": 18,
+      "avg_basket_value": 2.1281,
+      "rfm_score": 0.0763,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 1
+    },
+    {
+      "customer_id": 1830,
+      "uplift_x": 0.3028,
+      "uplift_t": 0.5379999876022339,
+      "p_treated": 0.631600022315979,
+      "p_control": 0.09359999746084213,
+      "segment": "Persuadable",
+      "purchase_frequency": 1,
+      "avg_basket_value": 5.6343,
+      "rfm_score": 0.1047,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 1292,
+      "uplift_x": 0.2876,
+      "uplift_t": 0.3824999928474426,
+      "p_treated": 0.8568000197410583,
+      "p_control": 0.4742000102996826,
+      "segment": "Persuadable",
+      "purchase_frequency": 26,
+      "avg_basket_value": 2.9611,
+      "rfm_score": 0.257,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 1,
+      "purchase": 1
+    },
+    {
+      "customer_id": 565,
+      "uplift_x": 0.2854,
+      "uplift_t": -0.01600000075995922,
+      "p_treated": 0.4918000102043152,
+      "p_control": 0.5077999830245972,
+      "segment": "Persuadable",
+      "purchase_frequency": 19,
+      "avg_basket_value": 3.6172,
+      "rfm_score": 0.091,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 1
+    },
+    {
+      "customer_id": 739,
+      "uplift_x": 0.2837,
+      "uplift_t": 0.618399977684021,
+      "p_treated": 0.6915000081062317,
+      "p_control": 0.0729999989271164,
+      "segment": "Persuadable",
+      "purchase_frequency": 6,
+      "avg_basket_value": 2.5406,
+      "rfm_score": 0.0765,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 355,
+      "uplift_x": 0.2804,
+      "uplift_t": 0.3292999863624573,
+      "p_treated": 0.4668000042438507,
+      "p_control": 0.13750000298023224,
+      "segment": "Persuadable",
+      "purchase_frequency": 7,
+      "avg_basket_value": 5.0797,
+      "rfm_score": 0.1013,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 1581,
+      "uplift_x": 0.2774,
+      "uplift_t": 0.2168000042438507,
+      "p_treated": 0.8998000025749207,
+      "p_control": 0.6830000281333923,
+      "segment": "Persuadable",
+      "purchase_frequency": 24,
+      "avg_basket_value": 2.9911,
+      "rfm_score": 0.3299,
+      "promo_sensitivity_score": 0.0494,
+      "treatment": 1,
+      "purchase": 1
+    },
+    {
+      "customer_id": 559,
+      "uplift_x": 0.269,
+      "uplift_t": 0.43790000677108765,
+      "p_treated": 0.6862999796867371,
+      "p_control": 0.2484000027179718,
+      "segment": "Persuadable",
+      "purchase_frequency": 27,
+      "avg_basket_value": 2.8334,
+      "rfm_score": 0.0861,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 1626,
+      "uplift_x": 0.2669,
+      "uplift_t": 0.2766000032424927,
+      "p_treated": 0.38920000195503235,
+      "p_control": 0.11259999871253967,
+      "segment": "Persuadable",
+      "purchase_frequency": 2,
+      "avg_basket_value": 5.37,
+      "rfm_score": 0.1025,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 2091,
+      "uplift_x": 0.2657,
+      "uplift_t": 0.40049999952316284,
+      "p_treated": 0.9332000017166138,
+      "p_control": 0.532800018787384,
+      "segment": "Persuadable",
+      "purchase_frequency": 14,
+      "avg_basket_value": 2.9736,
+      "rfm_score": 0.3299,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 1
+    },
+    {
+      "customer_id": 704,
+      "uplift_x": 0.2627,
+      "uplift_t": 0.5507000088691711,
+      "p_treated": 0.6833000183105469,
+      "p_control": 0.13259999454021454,
+      "segment": "Persuadable",
+      "purchase_frequency": 9,
+      "avg_basket_value": 2.3191,
+      "rfm_score": 0.0753,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 1888,
+      "uplift_x": 0.2604,
+      "uplift_t": 0.4867999851703644,
+      "p_treated": 0.6455000042915344,
+      "p_control": 0.15870000422000885,
+      "segment": "Persuadable",
+      "purchase_frequency": 11,
+      "avg_basket_value": 2.1525,
+      "rfm_score": 0.0743,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 529,
+      "uplift_x": 0.2593,
+      "uplift_t": 0.5929999947547913,
+      "p_treated": 0.8664000034332275,
+      "p_control": 0.2734000086784363,
+      "segment": "Persuadable",
+      "purchase_frequency": 55,
+      "avg_basket_value": 2.5737,
+      "rfm_score": 0.0926,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 1,
+      "purchase": 1
+    },
+    {
+      "customer_id": 1035,
+      "uplift_x": 0.2585,
+      "uplift_t": 0.20649999380111694,
+      "p_treated": 0.37770000100135803,
+      "p_control": 0.1712999939918518,
+      "segment": "Persuadable",
+      "purchase_frequency": 4,
+      "avg_basket_value": 5.2297,
+      "rfm_score": 0.1018,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 54,
+      "uplift_x": 0.2565,
+      "uplift_t": 0.5370000004768372,
+      "p_treated": 0.6705999970436096,
+      "p_control": 0.13359999656677246,
+      "segment": "Persuadable",
+      "purchase_frequency": 11,
+      "avg_basket_value": 3.0321,
+      "rfm_score": 0.0828,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 1243,
+      "uplift_x": 0.2546,
+      "uplift_t": 0.2011999934911728,
+      "p_treated": 0.3799000084400177,
+      "p_control": 0.17870000004768372,
+      "segment": "Persuadable",
+      "purchase_frequency": 15,
+      "avg_basket_value": 3.4205,
+      "rfm_score": 0.0978,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 186,
+      "uplift_x": 0.2545,
+      "uplift_t": -0.1446000039577484,
+      "p_treated": 0.49059998989105225,
+      "p_control": 0.635200023651123,
+      "segment": "Persuadable",
+      "purchase_frequency": 2,
+      "avg_basket_value": 4.9227,
+      "rfm_score": 0.0981,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 1
+    },
+    {
+      "customer_id": 2117,
+      "uplift_x": 0.2475,
+      "uplift_t": 0.1898999959230423,
+      "p_treated": 0.8632000088691711,
+      "p_control": 0.67330002784729,
+      "segment": "Persuadable",
+      "purchase_frequency": 62,
+      "avg_basket_value": 1.6158,
+      "rfm_score": 0.2989,
+      "promo_sensitivity_score": 0.0366,
+      "treatment": 1,
+      "purchase": 1
+    },
+    {
+      "customer_id": 932,
+      "uplift_x": 0.2447,
+      "uplift_t": 0.07680000364780426,
+      "p_treated": 0.8766999840736389,
+      "p_control": 0.7997999787330627,
+      "segment": "Persuadable",
+      "purchase_frequency": 156,
+      "avg_basket_value": 3.1541,
+      "rfm_score": 0.3141,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 1,
+      "purchase": 1
+    },
+    {
+      "customer_id": 2096,
+      "uplift_x": 0.244,
+      "uplift_t": 0.382999986410141,
+      "p_treated": 0.7656999826431274,
+      "p_control": 0.38260000944137573,
+      "segment": "Persuadable",
+      "purchase_frequency": 26,
+      "avg_basket_value": 3.3037,
+      "rfm_score": 0.0903,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    },
+    {
+      "customer_id": 2219,
+      "uplift_x": 0.2412,
+      "uplift_t": -0.07999999821186066,
+      "p_treated": 0.5909000039100647,
+      "p_control": 0.6708999872207642,
+      "segment": "Persuadable",
+      "purchase_frequency": 22,
+      "avg_basket_value": 18.6541,
+      "rfm_score": 0.2371,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 1
+    },
+    {
+      "customer_id": 1669,
+      "uplift_x": 0.2395,
+      "uplift_t": 0.053199999034404755,
+      "p_treated": 0.8820000290870667,
+      "p_control": 0.8288000226020813,
+      "segment": "Persuadable",
+      "purchase_frequency": 8,
+      "avg_basket_value": 3.0669,
+      "rfm_score": 0.3722,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 1
+    },
+    {
+      "customer_id": 1813,
+      "uplift_x": 0.2326,
+      "uplift_t": 0.14470000565052032,
+      "p_treated": 0.4300999939441681,
+      "p_control": 0.28529998660087585,
+      "segment": "Persuadable",
+      "purchase_frequency": 3,
+      "avg_basket_value": 2.7542,
+      "rfm_score": 0.1175,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 1
+    },
+    {
+      "customer_id": 1444,
+      "uplift_x": 0.2276,
+      "uplift_t": 0.41909998655319214,
+      "p_treated": 0.6859999895095825,
+      "p_control": 0.2669000029563904,
+      "segment": "Persuadable",
+      "purchase_frequency": 23,
+      "avg_basket_value": 2.6128,
+      "rfm_score": 0.1726,
+      "promo_sensitivity_score": 0.0,
+      "treatment": 0,
+      "purchase": 0
+    }
+  ],
+  "weekly_trend": [
+    52.04,
+    53.81,
+    55.83,
+    58.18,
+    59.3,
+    62.14,
+    63.91,
+    65.61,
+    67.09,
+    69.56,
+    71.89,
+    74.52
+  ],
+  "shap_importance": [
+    {
+      "feature": "Rfm Score",
+      "shap_importance": 1.20548
+    },
+    {
+      "feature": "Recency Days",
+      "shap_importance": 0.82756
+    },
+    {
+      "feature": "Purchase Frequency",
+      "shap_importance": 0.66091
+    },
+    {
+      "feature": "Weekend Shopper",
+      "shap_importance": 0.47807
+    },
+    {
+      "feature": "Engagement Score",
+      "shap_importance": 0.44072
+    },
+    {
+      "feature": "Value Score",
+      "shap_importance": 0.41452
+    },
+    {
+      "feature": "Avg Basket Value",
+      "shap_importance": 0.38922
+    },
+    {
+      "feature": "Num Categories",
+      "shap_importance": 0.33998
+    },
+    {
+      "feature": "Store Visits",
+      "shap_importance": 0.19659
+    },
+    {
+      "feature": "Age Encoded",
+      "shap_importance": 0.14218
+    },
+    {
+      "feature": "Promo Sensitivity Score",
+      "shap_importance": 0.05999
+    },
+    {
+      "feature": "Income Encoded",
+      "shap_importance": 0.04078
+    },
+    {
+      "feature": "Coupon Redemption Rate",
+      "shap_importance": 0.03371
+    },
+    {
+      "feature": "Household Size",
+      "shap_importance": 0.03229
+    },
+    {
+      "feature": "Past Promo Response",
+      "shap_importance": 0.01904
+    },
+    {
+      "feature": "Married",
+      "shap_importance": 0.0
+    },
+    {
+      "feature": "Discount Sensitivity",
+      "shap_importance": 0.0
+    },
+    {
+      "feature": "Recency Score",
+      "shap_importance": 0.0
+    }
+  ]
+}
